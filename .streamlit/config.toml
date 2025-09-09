@@ -1,0 +1,7 @@
+# .streamlit/config.toml
+[theme]
+base = "dark"
+primaryColor = "#29b5e8"
+
+[browser]
+gatherUsageStats = false
